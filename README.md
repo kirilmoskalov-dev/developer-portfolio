@@ -1,12 +1,12 @@
-# Developer Portfolio — V1.0
+### Developer Portfolio — V1.0
 
-A personal portfolio website developed by Kiril Moskalov
-to showcase my technical skills, projects and professional
-development as an aspiring Software Developer.
+A responsive, multilingual portfolio showcasing my projects,
+technical skills and professional development.
 
-## Live Website
+**Technologies:** HTML5, CSS3, JavaScript
 
-[View Developer Portfolio](https://kirilmoskalov-dev.github.io/developer-portfolio/)
+[Live Website](https://kirilmoskalov-dev.github.io/developer-portfolio/) |
+[Source Code](https://github.com/kirilmoskalov-dev/developer-portfolio)
 
 ## Features
 
