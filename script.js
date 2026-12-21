@@ -71,8 +71,11 @@ const translations = {
         instagramLink: "My Instagram — I'm a positive person xD",
         themeDark: "Dark Mode",
         themeLight: "Light Mode",
-       telegramLink: "My Telegram — Feel free to message me xD",
-       websiteExplorelink: "My flagship web development project featuring 65 cities, 393 attractions, interactive maps, multilingual content, digital passports, and personalized travel features. Built with HTML, CSS, JavaScript, and TypeScript. Public Beta launched on December 20, 2026."
+        telegramLink: "My Telegram — Feel free to message me xD",
+        websiteExplorelink: "My flagship web development project featuring 65 cities, 393 attractions, interactive maps, multilingual content, digital passports, and personalized travel features. Built with HTML, CSS, JavaScript, and TypeScript. Public Beta launched on December 20, 2026.",
+        linkedinLink: "My Linkedin"
+
+       
 
     },
 
@@ -101,7 +104,8 @@ const translations = {
         themeDark: "Donkere modus",
         themeLight: "Lichte modus",
         telegramLink: "Mijn Telegram — Stuur me gerust een berichtje xD",
-        websiteExplorelink: "Mijn voornaamste webontwikkelingsproject, met 65 steden, 393 bezienswaardigheden, interactieve kaarten, meertalige content, digitale paspoorten en gepersonaliseerde reisfuncties. Gebouwd met HTML, CSS, JavaScript en TypeScript. De publieke bètaversie werd gelanceerd op 20 december 2026."
+        websiteExplorelink: "Mijn voornaamste webontwikkelingsproject, met 65 steden, 393 bezienswaardigheden, interactieve kaarten, meertalige content, digitale paspoorten en gepersonaliseerde reisfuncties. Gebouwd met HTML, CSS, JavaScript en TypeScript. De publieke bètaversie werd gelanceerd op 20 december 2026.",
+        linkedinLink: "Mijn Linkesin"
 
 
     },
@@ -132,6 +136,8 @@ const translations = {
         telegramLink: "Мой Telegram — пишите смело xD",
         websiteExplorelink: "Мой флагманский проект в сфере веб-разработки, включающий 65 городов, 393 достопримечательности, интерактивные карты, многоязычный контент, цифровые паспорта и персонализированные функции для путешественников. Проект создан с использованием HTML, CSS, JavaScript и TypeScript. Публичная бета-версия была запущена 20 декабря 2026 года.",
         projectsButton: "Показать мои проекты",
+        linkedinLink: "Мой Linkedin"
+        
     },
 
     ua: {
@@ -159,7 +165,8 @@ const translations = {
         themeDark: "Темний режим",
         themeLight: "Світлий режим",
         telegramLink: "Мій Telegram — сміливо пишіть мені xD",
-        websiteExplorelink: "Мій флагманський проєкт у сфері веброзробки, що охоплює 65 міст і 393 пам’ятки та містить інтерактивні карти, багатомовний контент, цифрові паспорти й персоналізовані функції для подорожей. Створений з використанням HTML, CSS, JavaScript і TypeScript. Публічна бета-версія запущена 20 грудня 2026 року."
+        websiteExplorelink: "Мій флагманський проєкт у сфері веброзробки, що охоплює 65 міст і 393 пам’ятки та містить інтерактивні карти, багатомовний контент, цифрові паспорти й персоналізовані функції для подорожей. Створений з використанням HTML, CSS, JavaScript і TypeScript. Публічна бета-версія запущена 20 грудня 2026 року.",
+        linkedinLink: "Мій Linkedin"
        
     }
 };
@@ -190,6 +197,7 @@ function setLanguage(language) {
     document.querySelector("#instagramLink").textContent = text.instagramLink;
     document.querySelector("#telegramLink").textContent = text.telegramLink;
     document.querySelector("#websiteExplorelink").textContent = text.websiteExplorelink;
+    document.querySelector("#linkedinLink").textContent = text.linkedinLink;
    
 
     themeButton.textContent = document.body.classList.contains("dark-mode")
