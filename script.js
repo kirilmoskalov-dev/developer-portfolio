@@ -29,7 +29,8 @@ themeButton.addEventListener("click", function() {
 
      } else {
 
-        themeButton.textContent = "Dark Mode";
+        themeButton.textContent =
+    translations[currentLanguage].themeLight;
         localStorage.setItem("theme","light");
      }
     
@@ -56,7 +57,6 @@ const translations = {
         projectsButton: "Show my projects",
         projectsInfo: "Here you can find my programming projects.",
         contactText: "If you would like to contact me, you can reach me by email or visit my GitHub.",
-        headerText: "Software Developer in Training",
         projectsShown: "Projects are shown",
         skillsTitle: "Skills",
         projectsTitle: "Projects",
@@ -86,7 +86,6 @@ const translations = {
         projectsButton: "Bekijk mijn projecten",
         projectsInfo: "Hier vind je mijn programmeerprojecten.",
         contactText: "Als je contact met mij wilt opnemen, kun je mij een e-mail sturen of mijn GitHub bezoeken.",
-        headerText: "Softwareontwikkelaar in opleiding",
         projectsShown: "Projecten worden weergegeven",
         skillsTitle: "Vaardigheden",
         projectsTitle: "Projecten",
@@ -116,7 +115,6 @@ const translations = {
         aboutText: "Привет! Я Кирилл, начинающий разработчик программного обеспечения, живущий в Нидерландах. Я начал изучать программирование в августе 2026 года и с тех пор создаю проекты с использованием Python, JavaScript, HTML и CSS. Мой самый большой текущий проект — ExploreWorld, сайт о путешествиях с городами, достопримечательностями, интерактивными функциями и поддержкой нескольких языков. Мне нравится находить и исправлять ошибки, решать задачи и понимать, как работает код. Недавно я достиг личного учебного уровня Pre-Junior. Моя долгосрочная цель — стать профессиональным разработчиком и построить своё будущее в США.",
         projectsInfo: "Здесь вы можете найти мои проекты по программированию.",
         contactText: "Если вы хотите связаться со мной, вы можете написать мне по электронной почте или посетить мой GitHub.",
-        headerText: "Разработчик программного обеспечения в процессе обучения",
         projectsShown: "Проекты показаны",
         skillsTitle: "Навыки",
         projectsTitle: "Проекты",
@@ -132,7 +130,8 @@ const translations = {
         themeDark: "Тёмный режим",
         themeLight: "Светлый режим",
         telegramLink: "Мой Telegram — пишите смело xD",
-        websiteExplorelink: "Мой флагманский проект в сфере веб-разработки, включающий 65 городов, 393 достопримечательности, интерактивные карты, многоязычный контент, цифровые паспорта и персонализированные функции для путешественников. Проект создан с использованием HTML, CSS, JavaScript и TypeScript. Публичная бета-версия была запущена 20 декабря 2026 года."
+        websiteExplorelink: "Мой флагманский проект в сфере веб-разработки, включающий 65 городов, 393 достопримечательности, интерактивные карты, многоязычный контент, цифровые паспорта и персонализированные функции для путешественников. Проект создан с использованием HTML, CSS, JavaScript и TypeScript. Публичная бета-версия была запущена 20 декабря 2026 года.",
+        projectsButton: "Показать мои проекты",
     },
 
     ua: {
@@ -145,7 +144,6 @@ const translations = {
         projectsButton: "Показати мої проєкти",
         projectsInfo: "Тут ви можете знайти мої проєкти з програмування.",
         contactText: "Якщо ви хочете зв’язатися зі мною, ви можете написати мені електронною поштою або відвідати мій GitHub.",
-        headerText: "Розробник програмного забезпечення в процесі навчання",
         projectsShown: "Проєкти показано",
         skillsTitle: "Навички",
         projectsTitle: "Проєкти",
